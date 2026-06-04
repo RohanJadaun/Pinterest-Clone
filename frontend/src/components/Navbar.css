@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 40px;
+
+  background: rgba(15, 23, 42, 0.8);
+
+  backdrop-filter: blur(15px);
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-right: 25px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #8b5cf6;
+}
+
+nav button {
+  border: none;
+  padding: 10px 18px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #9333ea
+  );
+
+  color: white;
+  cursor: pointer;
+}

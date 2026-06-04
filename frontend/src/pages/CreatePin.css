@@ -1,0 +1,59 @@
+.create-pin {
+  max-width: 600px;
+
+  margin: 50px auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(10px);
+}
+
+.create-pin h1 {
+  text-align: center;
+}
+
+.create-pin form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.create-pin input,
+.create-pin textarea {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+}
+
+.create-pin button {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #9333ea
+  );
+
+  color: white;
+
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
